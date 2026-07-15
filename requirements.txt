@@ -1,0 +1,5 @@
+streamlit
+tensorflow
+sentence-transformers
+numpy
+emoji
